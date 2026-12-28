@@ -23,7 +23,7 @@ jobs:
 
       - name: Deploy Website to S3
         run: |
-          aws s3 sync . s3://bibek-bibek \
+          aws s3 sync . s3://bibek-bibek1 \
             --delete \
             --exclude ".git/*" \
             --exclude ".github/*"
